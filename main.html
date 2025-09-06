@@ -1,0 +1,666 @@
+
+    <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css"> 
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <style>
+        
+    /* Section */
+    #contactt {
+      padding: 60px 20px;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    /* Header */
+    .contact-header {
+      text-align: center;
+      margin-bottom: 50px;
+    }
+    .contact-header h2 {
+      font-size: 40px;
+      font-weight: bold;
+      margin-bottom: 10px;
+      color: #222;
+    }
+    .contact-header p {
+      font-size: 18px;
+      color: #666;
+      max-width: 700px;
+      margin: auto;
+    }
+
+    /* Contact Cards */
+    .contact-info {
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      flex-wrap: wrap;
+    }
+
+    .contact-card {
+      flex: 1;
+      min-width: 280px;
+      max-width: 350px;
+      background: #fff;
+      text-align: center;
+      padding: 30px 20px;
+      border-radius: 15px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      transition: all 0.4s ease;
+    }
+
+    .contact-card:hover {
+      transform: translateY(-8px);
+      background: #198754;
+      color: #fff;
+    }
+
+    /* Icon Styling */
+    .contact-card svg {
+      width: 55px;
+      height: 55px;
+      margin-bottom: 15px;
+      color: #198754;
+      transition: color 0.4s ease;
+    }
+
+    .contact-card:hover svg {
+      color: #fff;
+    }
+
+    /* Titles */
+    .contact-card h3 {
+      font-size: 22px;
+      margin: 10px 0;
+    }
+
+    .contact-card p {
+      font-size: 18px;
+      color: #555;
+      transition: color 0.4s ease;
+    }
+
+    .contact-card:hover p {
+      color: #fff;
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      .contact-info {
+        flex-direction: column;
+        align-items: center;
+      }
+      .contact-card {
+        max-width: 100%;
+      }
+    }
+    </style>
+</head>
+<body>
+  
+  <div class="main">
+    <!-- Navbar -->
+    <div class="navbar">
+      <h1><span>|</span> BizPage</h1>
+      <div class="menu-toggle" onclick="document.querySelector('.navbar').classList.toggle('active')">
+        ☰
+      </div>
+      <div class="nav-links">
+        <a href="">HOME</a>
+        <a href="#about">ABOUT</a>
+        <a href="#service">SERVICE</a>
+        <a href="#portfolio">PORTFOLIO</a>
+        <a href="#team">TEAM</a>
+        <a href="#blog">BLOG</a>
+        <a href="#contact">CONTACT</a>
+      </div>
+    </div>
+
+    <!-- Hero section -->
+    <div class="hero" data-aos="fade-up">
+      <h1>We are Professional</h1>
+      <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Recusandae beatae omnis corrupti consequuntur ab soluta dolores voluptatibus itaque odio sunt autem dolorum officia.</p>
+      <button>Get Started</button>
+    </div>
+  </div>
+  
+
+  
+  <section id="service">
+    <h2>Our Services</h2>
+    <p class="section-subtitle">We provide top-quality services to help your business grow.</p>
+
+    <div class="services-grid">
+      <!-- Service 1 -->
+      <div class="service-card">
+        <div class="service-icon">
+          <!-- Suitcase Icon -->
+          <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 16 16">
+            <path d="M5 2a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2h3.5A1.5 1.5 0 0 1 16 
+            3.5v9a1.5 1.5 0 0 1-1.5 
+            1.5H14a.5.5 0 0 1-1 0H3a.5.5 
+            0 0 1-1 0h-.5A1.5 1.5 0 0 1 0 
+            12.5v-9A1.5 1.5 0 0 1 1.5 
+            2zm1 0h4a1 1 0 0 0-1-1H7a1 1 0 
+            0 0-1 1M1.5 
+            3a.5.5 0 0 0-.5.5v9a.5.5 0 0 
+            0 .5.5H3V3zM15 
+            12.5v-9a.5.5 0 0 0-.5-.5H13v10h1.5a.5.5 
+            0 0 0 .5-.5m-3 .5V3H4v10z"/>
+          </svg>
+        </div>
+        <h3>Lorem, ipsum</h3>
+        <p>Voluptatum deleniti atque corrupti quos dolores et quas molestias excepturi sint occaecati cupiditate non provident.</p>
+        <a href="#" class="learn-more">
+          Learn more
+          <!-- Arrow Icon -->
+          <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 16 16" width="20" height="20">
+            <path fill-rule="evenodd" d="M1 8a.5.5 0 0 1 
+            .5-.5h11.793l-3.147-3.146a.5.5 0 0 
+            1 .708-.708l4 4a.5.5 0 0 1 
+            0 .708l-4 4a.5.5 0 0 1-.708-.708L13.293 
+            8.5H1.5A.5.5 0 0 1 1 8"/>
+          </svg>
+        </a>
+      </div>
+
+      <!-- Service 2 -->
+      <div class="service-card">
+        <div class="service-icon">
+          <!-- Checklist Icon -->
+          <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 16 16">
+            <path d="M14.5 3a.5.5 0 0 1 .5.5v9a.5.5 
+            0 0 1-.5.5h-13a.5.5 
+            0 0 1-.5-.5v-9a.5.5 
+            0 0 1 .5-.5zm-13-1A1.5 
+            1.5 0 0 0 0 3.5v9A1.5 1.5 
+            0 0 0 1.5 
+            14h13a1.5 1.5 0 0 0 1.5-1.5v-9A1.5 1.5 
+            0 0 0 14.5 2z"/>
+            <path d="M7 5.5a.5.5 0 0 1 .5-.5h5a.5.5 
+            0 0 1 0 
+            1h-5a.5.5 0 0 1-.5-.5m-1.496-.854a.5.5 
+            0 0 1 0 .708l-1.5 1.5a.5.5 0 0 1-.708 
+            0l-.5-.5a.5.5 0 1 1 .708-.708l.146.147 
+            1.146-1.147a.5.5 0 0 1 .708 0"/>
+          </svg>
+        </div>
+        <h3>Dolor Sitema</h3>
+        <p>Minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat tarad limino ata.</p>
+        <a href="#" class="learn-more">
+          Learn more
+          <!-- Arrow Icon -->
+          <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 16 16" width="20" height="20">
+            <path fill-rule="evenodd" d="M1 8a.5.5 0 0 1 
+            .5-.5h11.793l-3.147-3.146a.5.5 0 0 
+            1 .708-.708l4 4a.5.5 0 0 1 
+            0 .708l-4 4a.5.5 0 0 1-.708-.708L13.293 
+            8.5H1.5A.5.5 0 0 1 1 8"/>
+          </svg>
+        </a>
+      </div>
+
+      <!-- Service 3 -->
+      <div class="service-card">
+        <div class="service-icon">
+          <!-- Reception Icon -->
+          <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 16 16">
+            <path d="M0 11.5a.5.5 0 0 1 .5-.5h2a.5.5 0 0 
+            1 .5.5v2a.5.5 0 0 1-.5.5h-2a.5.5 
+            0 0 1-.5-.5zm4-3a.5.5 0 0 1 
+            .5-.5h2a.5.5 0 0 1 .5.5v5a.5.5 
+            0 0 1-.5.5h-2a.5.5 0 0 
+            1-.5-.5zm4-3a.5.5 0 0 1 
+            .5-.5h2a.5.5 0 0 1 .5.5v8a.5.5 
+            0 0 1-.5.5h-2a.5.5 0 0 
+            1-.5-.5zm4-3a.5.5 0 0 1 
+            .5-.5h2a.5.5 0 0 1 .5.5v11a.5.5 
+            0 0 1-.5.5h-2a.5.5 0 0 1-.5-.5z"/>
+          </svg>
+        </div>
+        <h3>Sed ut Perspiciatis</h3>
+        <p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.</p>
+        <a href="#" class="learn-more">
+          Learn more
+          <!-- Arrow Icon -->
+          <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 16 16" width="20" height="20">
+            <path fill-rule="evenodd" d="M1 8a.5.5 0 0 1 
+            .5-.5h11.793l-3.147-3.146a.5.5 0 0 
+            1 .708-.708l4 4a.5.5 0 0 1 
+            0 .708l-4 4a.5.5 0 0 1-.708-.708L13.293 
+            8.5H1.5A.5.5 0 0 1 1 8"/>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </section>
+<!-- About Section -->
+  <section id="about">
+    <h1>About Us</h1>
+    <p class="subtitle">Necessitatibus eius consequatur ex aliquid fuga eum quidem sint consectetur velit</p>
+
+    <div class="about-container">
+      <!-- Left Text -->
+      <div class="about-text">
+        <p style="color: gray; font-size: 18px;">WHO WE ARE</p>
+        <h3>Unleashing Potential with Creative Strategy</h3>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod incididunt ut labore et dolore magna aliqua.</p>
+
+        <ul>
+          <li>Ullamco laboris nisi ut aliquip ex ea commodo consequat.</li>
+          <li>Ullamco laboris nisi ut aliquip ex ea commodo consequat.</li>
+          <li>Duis aute irure dolor in reprehenderit in voluptate velit.</li>
+          <li>Ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate trideta storacalaperda mastiro dolore eu fugiat nulla pariatur.</li>
+        </ul>
+
+        <button class="btn">Read more →</button>
+      </div>
+
+      <!-- Right Images -->
+      <div class="about-images">
+        <img src="https://themewagon.github.io/bizpage/assets/img/about-company-1.jpg" alt="" class="big-img">
+        <img src="https://themewagon.github.io/bizpage/assets/img/about-company-2.jpg" alt="">
+        <img src="https://themewagon.github.io/bizpage/assets/img/about-company-3.jpg" alt="">
+      </div>
+    </div>
+  </section>
+
+
+<!-- Counter Section -->
+  <section class="counter-section">
+    <div class="counter-container">
+      <div class="counter-box" data-aos="zoom-in">
+        <h1>232</h1>
+        <p>Clients</p>
+      </div>
+      <div class="counter-box" data-aos="fade-up">
+        <h1>521</h1>
+        <p>Projects</p>
+      </div>
+      <div class="counter-box" data-aos="zoom-in">
+        <h1>1453</h1>
+        <p>Hours Of Support</p>
+      </div>
+      <div class="counter-box" data-aos="fade-up">
+        <h1>32</h1>
+        <p>Workers</p>
+      </div>
+    </div>
+  </section>
+ <!-- Services Section -->
+  <section id="service">
+    <h2>Services</h2>
+    <p class="section-subtitle">
+      Necessitatibus eius consequatur ex aliquid fuga eum quidem sint consectetur velit
+    </p>
+
+    <div class="services-grid">
+      <!-- Card 1 -->
+      <div class="service-card">
+        <div class="service-icon">
+          <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" class="bi bi-briefcase" viewBox="0 0 16 16">
+            <path d="M0 4a2 2 0 0 1 2-2h3V1a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v1h3a2 2 0 0 1 2 2v1H0zm11-2H5V1h6z"/>
+            <path d="M0 6h16v6a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2zm3.5 3a.5.5 0 1 0 0-1 .5.5 0 0 0 0 1"/>
+          </svg>
+        </div>
+        <h3>Lorem Ipsum</h3>
+        <p>Voluptatum deleniti atque corrupti quos dolores et quas molestias excepturi sint occaecati cupiditate non provident.</p>
+        <a href="#" class="learn-more">Learn More 
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-arrow-right" viewBox="0 0 16 16">
+            <path fill-rule="evenodd" d="M1 8a.5.5 0 0 1 .5-.5h11.793l-3.147-3.146a.5.5 0 0 1 .708-.708l4 4a.5.5 0 0 1 0 .708l-4 4a.5.5 0 0 1-.708-.708L13.293 8.5H1.5A.5.5 0 0 1 1 8"/>
+          </svg>
+        </a>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="service-card">
+        <div class="service-icon">
+          <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" class="bi bi-card-checklist" viewBox="0 0 16 16">
+            <path d="M14.5 3a.5.5 0 0 1 .5.5v9a.5.5 0 0 1-.5.5h-13a.5.5 0 0 1-.5-.5v-9a.5.5 0 0 1 .5-.5zm-13-1A1.5 1.5 0 0 0 0 3.5v9A1.5 1.5 0 0 0 1.5 14h13a1.5 1.5 0 0 0 1.5-1.5v-9A1.5 1.5 0 0 0 14.5 2z"/>
+            <path d="M7 5.5a.5.5 0 0 1 .5-.5h5a.5.5 0 0 1 0 1h-5a.5.5 0 0 1-.5-.5"/>
+          </svg>
+        </div>
+        <h3>Dolor Sitema</h3>
+        <p>Minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+        <a href="#" class="learn-more">Learn More 
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-arrow-right" viewBox="0 0 16 16">
+            <path fill-rule="evenodd" d="M1 8a.5.5 0 0 1 .5-.5h11.793l-3.147-3.146a.5.5 0 0 1 .708-.708l4 4a.5.5 0 0 1 0 .708l-4 4a.5.5 0 0 1-.708-.708L13.293 8.5H1.5A.5.5 0 0 1 1 8"/>
+          </svg>
+        </a>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="service-card">
+        <div class="service-icon">
+          <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" class="bi bi-bar-chart-line" viewBox="0 0 16 16">
+            <path d="M0 0h1v15h15v1H0z"/>
+            <path d="M10 10h1v5h-1zm-4-3h1v8H6zm-4-2h1v10H2z"/>
+          </svg>
+        </div>
+        <h3>Sed Perspiciatis</h3>
+        <p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.</p>
+        <a href="#" class="learn-more">Learn More 
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-arrow-right" viewBox="0 0 16 16">
+            <path fill-rule="evenodd" d="M1 8a.5.5 0 0 1 .5-.5h11.793l-3.147-3.146a.5.5 0 0 1 .708-.708l4 4a.5.5 0 0 1 0 .708l-4 4a.5.5 0 0 1-.708-.708L13.293 8.5H1.5A.5.5 0 0 1 1 8"/>
+          </svg>
+        </a>
+      </div>
+
+      <!-- Card 4 -->
+      <div class="service-card">
+        <div class="service-icon">
+          <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" class="bi bi-binoculars" viewBox="0 0 16 16">
+            <path d="M3 2a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v2H3zm-2 5a2 2 0 0 1 2-2V5h10v.001a2 2 0 0 1 2 2V14a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V7z"/>
+          </svg>
+        </div>
+        <h3>Magni Dolores</h3>
+        <p>Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+        <a href="#" class="learn-more">Learn More 
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-arrow-right" viewBox="0 0 16 16">
+            <path fill-rule="evenodd" d="M1 8a.5.5 0 0 1 .5-.5h11.793l-3.147-3.146a.5.5 0 0 1 .708-.708l4 4a.5.5 0 0 1 0 .708l-4 4a.5.5 0 0 1-.708-.708L13.293 8.5H1.5A.5.5 0 0 1 1 8"/>
+          </svg>
+        </a>
+      </div>
+
+      <!-- Card 5 -->
+      <div class="service-card">
+        <div class="service-icon">
+          <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" class="bi bi-globe" viewBox="0 0 16 16">
+            <path d="M0 8a8 8 0 1 0 16 0A8 8 0 0 0 0 8"/>
+          </svg>
+        </div>
+        <h3>Nemo Enim</h3>
+        <p>At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium voluptatum deleniti.</p>
+        <a href="#" class="learn-more">Learn More 
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-arrow-right" viewBox="0 0 16 16">
+            <path fill-rule="evenodd" d="M1 8a.5.5 0 0 1 .5-.5h11.793l-3.147-3.146a.5.5 0 0 1 .708-.708l4 4a.5.5 0 0 1 0 .708l-4 4a.5.5 0 0 1-.708-.708L13.293 8.5H1.5A.5.5 0 0 1 1 8"/>
+          </svg>
+        </a>
+      </div>
+
+      <!-- Card 6 -->
+      <div class="service-card">
+        <div class="service-icon">
+          <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" class="bi bi-clock-history" viewBox="0 0 16 16">
+            <path d="M8.515.876A7 7 0 1 0 15 8h-1a6 6 0 1 1-6-6z"/>
+            <path d="M7.5 3a.5.5 0 0 1 .5.5v4h3a.5.5 0 0 1 0 1H7V3.5a.5.5 0 0 1 .5-.5z"/>
+          </svg>
+        </div>
+        <h3>Eiusmod Tempor</h3>
+        <p>Ut enim ad minima veniam, quis nostrum exercitationem ullam corporis suscipit laboriosam.</p>
+        <a href="#" class="learn-more">Learn More 
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-arrow-right" viewBox="0 0 16 16">
+            <path fill-rule="evenodd" d="M1 8a.5.5 0 0 1 .5-.5h11.793l-3.147-3.146a.5.5 0 0 1 .708-.708l4 4a.5.5 0 0 1 0 .708l-4 4a.5.5 0 0 1-.708-.708L13.293 8.5H1.5A.5.5 0 0 1 1 8"/>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+<!-- CTA Section -->
+  <section class="cta" data-aos="fade-in-down">
+    <h2 data-aos="fade-up"><b>Call To Action</b></h2>
+    <p>
+      Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. 
+      Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+    </p>
+    <button>Call To Action</button>
+  </section>
+
+<section id="portfolio">
+
+  <!-- Portfolio Section -->
+  <h2>Portfolio</h2>
+  <p class="subtitle">Necessitatibus eius consequatur ex aliquid fuga eum quidem sint consectetur velit</p>
+
+  <div class="portfolio-menu">
+    <a href="#">ALL</a>
+    <a href="#">APP</a>
+    <a href="#">PRODUCT</a>
+    <a href="#">BRANDING</a>
+    <a href="#">BOOKS</a>
+  </div>
+
+  <div class="portfolio-grid">
+    <img src="images/bizpage/app-2.jpg" alt="App 2">
+    <img src="images/bizpage/app-3.jpg" alt="App 3">
+    <img src="images/bizpage/bi.jpg" alt="Branding">
+    <img src="images/bizpage/product-2.jpg" alt="Product 2">
+    <img src="images/bizpage/product-3.jpg" alt="Product 3">
+    <img src="images/bizpage/books-1.jpg" alt="Books 1">
+  </div>
+
+  <!-- Testimonials Section -->
+  <h2>Testimonials</h2>
+  <p class="subtitle">Necessitatibus eius consequatur ex aliquid fuga eum quidem sint consectetur velit</p>
+
+  <div class="testimonial">
+    <img src="https://themewagon.github.io/bizpage/assets/img/testimonials/testimonials-2.jpg" alt="Matt Brandon">
+    <h3>Matt Brandon</h3>
+    <p style="color: rgba(128,128,128,0.9);">Freelancer</p>
+
+    <div class="stars">
+     <i class="fas fa-star" style="color: gold; font-size: 30px;"></i>
+     <i class="fas fa-star" style="color: gold; font-size: 30px;"></i>
+     <i class="fas fa-star" style="color: gold; font-size: 30px;"></i>
+     <i class="fas fa-star" style="color: gold; font-size: 30px;"></i>
+     <i class="fas fa-star" style="color: gold; font-size: 30px;"></i>
+
+     
+    </div>
+
+    <blockquote>
+      Fugiat enim eram quae cillum dolore dolor amet nulla culpa multos export minim fugiat minim velit minim dolor enim
+      duis veniam ipsum anim magna sunt elit fore quem dolore labore illum veniam.
+    </blockquote>
+  </div>
+
+  <!-- Team Section -->
+  <h2>Team</h2>
+  <div class="team-grid">
+    <img src="https://themewagon.github.io/bizpage/assets/img/testimonials/testimonials-1.jpg" alt="Team Member 1">
+    <img src="https://bootstrapmade.com/content/demo/BizPage/assets/img/testimonials/testimonials-3.jpg" alt="Team Member 2">
+    <img src="https://bootstrapmade.com/content/demo/BizPage/assets/img/testimonials/testimonials-5.jpg" alt="Team Member 3">
+  </div>
+
+  <!-- FAQ Section -->
+  <h2>Frequently Asked Questions</h2>
+  <p class="subtitle">Necessitatibus eius consequatur ex aliquid fuga eum quidem sint consectetur velit</p>
+  <!-- FAQ Section -->
+  <section>
+    <!-- <h2>Frequently Asked Questions</h2> -->
+    <div class="faq-container">
+
+      <div class="faq-card">
+        <h3>Non consectetur a erat nam at lectus urna duis?</h3>
+        <p>Ac odio tempor orci dapibus. Aliquam eleifend mi in nulla?</p>
+      </div>
+
+      <div class="faq-card">
+        <h3>Feugiat scelerisque varius morbi enim nunc faucibus?</h3>
+        <p>Tempus quam pellentesque nec nam aliquam sem et tortor?</p>
+      </div>
+
+      <div class="faq-card">
+        <h3>Dolor sit amet consectetur adipiscing elit pellentesque?</h3>
+        <p>Perspiciatis quod quo quos nulla quo illum ullam?</p>
+      </div>
+
+      <div class="faq-card">
+        <h3>Another important question here?</h3>
+        <p>You can add more FAQ answers in the same card format.</p>
+      </div>
+
+      <div class="faq-card">
+        <h3>Can I extend this section easily?</h3>
+        <p>Yes! Just copy & paste another <code>.faq-card</code> and update content.</p>
+      </div>
+
+      <div class="faq-card">
+        <h3>Will this look good on mobile devices?</h3>
+        <p>Absolutely. The grid becomes single-column on smaller screens for readability.</p>
+      </div>
+
+    </div>
+  </section>
+<br>
+ <section id="contactt">
+    <!-- Header -->
+    <div class="contact-header">
+      <h2>Contact</h2>
+      <p>Necessitatibus eius consequatur ex aliquid fuga eum quidem sint consectetur velit</p>
+    </div>
+
+    <!-- Contact Info -->
+    <div class="contact-info">
+      <div class="contact-card">
+        <!-- Address Icon -->
+        <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" class="bi bi-geo-alt" viewBox="0 0 16 16">
+          <path d="M12.166 8.94c-.524 1.062-1.234 2.12-1.96 
+          3.07A32 32 0 0 1 8 14.58a32 32 0 0 1-2.206-2.57c-.726-.95-1.436-2.008-1.96-3.07C3.304 
+          7.867 3 6.862 3 6a5 5 0 0 1 10 0c0 .862-.305 
+          1.867-.834 2.94M8 16s6-5.686 6-10A6 6 
+          0 0 0 2 6c0 4.314 6 10 6 10"/>
+          <path d="M8 8a2 2 0 1 1 0-4 
+          2 2 0 0 1 0 4m0 1a3 3 0 
+          1 0 0-6 3 3 0 0 0 0 6"/>
+        </svg>
+        <h3>Address</h3>
+        <p>A108 Adam Street, New York, NY 535022</p>
+      </div>
+
+      <div class="contact-card">
+        <!-- Phone Icon -->
+        <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" class="bi bi-telephone" viewBox="0 0 16 16">
+          <path d="M3.654 1.328a.678.678 0 0 
+          0-1.015-.063L1.605 2.3c-.483.484-.661 
+          1.169-.45 1.77a17.6 17.6 0 0 0 
+          4.168 6.608 17.6 17.6 0 0 0 
+          6.608 4.168c.601.211 1.286.033 
+          1.77-.45l1.034-1.034a.678.678 
+          0 0 0-.063-1.015l-2.307-1.794a.68.68 
+          0 0 0-.58-.122l-2.19.547a1.75 
+          1.75 0 0 1-1.657-.459L5.482 
+          8.062a1.75 1.75 0 0 1-.46-1.657l.548-2.19a.68.68 
+          0 0 0-.122-.58z"/>
+        </svg>
+        <h3>Call Us</h3>
+        <p>+1 5589 55488 55</p>
+      </div>
+
+      <div class="contact-card">
+        <!-- Email Icon -->
+        <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" class="bi bi-envelope" viewBox="0 0 16 16">
+          <path d="M0 4a2 2 0 0 1 2-2h12a2 
+          2 0 0 1 2 2v8a2 2 0 0 
+          1-2 2H2a2 2 0 0 1-2-2zm2-1a1 
+          1 0 0 0-1 1v.217l7 4.2 
+          7-4.2V4a1 1 0 0 
+          0-1-1zm13 2.383-4.708 
+          2.825L15 11.105zm-.034 
+          6.876-5.64-3.471L8 
+          9.583l-1.326-.795-5.64 
+          3.47A1 1 0 0 0 2 
+          13h12a1 1 0 0 0 
+          .966-.741M1 11.105l4.708-2.897L1 
+          5.383z"/>
+        </svg>
+        <h3>Email Us</h3>
+        <p>info@example.com</p>
+      </div>
+    </div>
+  </section>
+  <!-- Contact Form --> <center>
+  <form>
+    <div class="form-group">
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+    </div>
+    <input type="text" placeholder="Subject" required style="margin-bottom:25px;">
+    <textarea placeholder="Message" required></textarea>
+    <br><br>
+    <center><button type="submit" class="submit-btn">Send Message</button></center>
+  </form></center>
+  <br><br><br>
+  <footer>
+    <div class="footer-container">
+      
+      <!-- About -->
+      <div class="footer-col">
+        <h3>BizPage</h3>
+        <ul>
+          <li>A108 Adam Street</li>
+          <li>New York, NY 535022</li>
+          <li>Phone: +1 5589 55488 55</li>
+          <li>Email: info@example.com</li>
+        </ul>
+      </div>
+
+      <!-- Useful Links -->
+      <div class="footer-col">
+        <h3>Useful Links</h3>
+        <ul>
+          <li>Home</li>
+          <li>About Us</li>
+          <li>Services</li>
+          <li>Terms of Service</li>
+          <li>Privacy Policy</li>
+        </ul>
+      </div>
+
+      <!-- Services -->
+      <div class="footer-col">
+        <h3>Our Services</h3>
+        <ul>
+          <li>Web Design</li>
+          <li>Web Development</li>
+          <li>Product Management</li>
+          <li>Marketing</li>
+          <li>Graphic Design</li>
+        </ul>
+      </div>
+
+      <!-- Newsletter -->
+      <div class="footer-col newsletter">
+        <h3>Our Newsletter</h3>
+        <p>Subscribe to our newsletter and receive the latest updates about our products and services!</p>
+        <div class="subscribe-box">
+          <input type="email" placeholder=" email">
+          <button style="margin-left: -120px;">Subscribe</button>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Social Icons (different set) -->
+    <div class="social-icons">
+      <a href="#"><i class="fab fa-linkedin-in"></i></a>
+      <a href="#"><i class="fab fa-youtube"></i></a>
+      <a href="#"><i class="fab fa-github"></i></a>
+      <a href="#"><i class="fab fa-whatsapp"></i></a>
+    </div>
+
+    <!-- Footer bottom -->
+    <div class="footer-bottom">
+      <p>© Copyright BizPage. All Rights Reserved<br>
+      Designed by BootstrapMade</p>
+    </div>
+  </footer>
+
+
+
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+AOS.init();
+</script>
+
+</body>
+</html>
+</body>
+</html>
